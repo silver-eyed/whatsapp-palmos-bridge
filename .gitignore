@@ -1,0 +1,5 @@
+node_modules/
+auth/
+server.log
+.DS_Store
+*.log
